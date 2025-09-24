@@ -1,27 +1,27 @@
-# Archivos de compilación específicos del kernel
+# Ignore Kernel especific files
 *.cmd
 
-# Archivos binarios y objetos
+# Ignore binaries and objects
 *.o
 *.ko
 *.mod.o
 *.mod.c
 
-# Archivos de símbolos y dependencias
+# Ignore symbols and dependencies
 Module.symvers
 modules.order
 
-# Archivos de respaldo o temporales
+# ignores temporal swap
 *~
 *.swp
 
-# Archivos generados por editores
+# Ignore code and other platform folders
 .DS_Store
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
 
-# Archivos de compilación
+# Ignore compilation files
 Makefile.bak
 

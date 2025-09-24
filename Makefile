@@ -1,15 +1,14 @@
-# Compila holamundo.c pero genera netfilter.ko
+# Compile rootkit
 obj-m += 1nV3rz.o
 
-# netfilter.o se construye a partir de holamundo.c
-netfilter-objs := nfilter.o
+
 
 all:
-	@echo "[*] Compilando módulo netfilter..."
+	@echo "[*] Compiling 1nV3rz Rootkit"
 	@make -C /lib/modules/$(shell uname -r)/build M=$(PWD) modules
-	@echo "[✓] Módulo netfilter compilado como netfilter.ko"
+	@echo "[✓] 1nV3rz was succesfully compile it, be carefull"
 
 clean:
-	@echo "[*] Limpiando entorno..."
+	@echo "[*] Cleaning enviroment"
 	@make -C /lib/modules/$(shell uname -r)/build M=$(PWD) clean
-	@echo "[✓] Limpieza completada"
+	@echo "[✓] Enviroment cleaned"

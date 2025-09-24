@@ -1,0 +1,27 @@
+# Archivos de compilación específicos del kernel
+*.cmd
+
+# Archivos binarios y objetos
+*.o
+*.ko
+*.mod.o
+*.mod.c
+
+# Archivos de símbolos y dependencias
+Module.symvers
+modules.order
+
+# Archivos de respaldo o temporales
+*~
+*.swp
+
+# Archivos generados por editores
+.DS_Store
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de compilación
+Makefile.bak
+
